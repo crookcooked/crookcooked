@@ -22,7 +22,7 @@ jobs:
           ./scripts/package-mac-release.sh
       - name: Publish release
         # Third-party action with write access: pinned to the v3.0.3 commit.
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5
         with:
           generate_release_notes: true
           files: |
